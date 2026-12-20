@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossa Equipe de Dentistas - Sorriso Santana</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="logo-area">
+            <span class="logo-icon">🦷</span>
+            <span class="logo-text">SORRISO SANTANA</span>
+        </div>
+        <nav class="main-nav">
+            <a href="../index.html">Home</a>
+            <a href="tratamentos.html">Tratamentos</a>
+            <a href="dentistas.html" class="active">Dentistas</a>
+            <a href="imprensa.html">Imprensa</a>
+        </nav>
+        <div class="header-actions">
+            <a href="https://wa.me/5511982288228" target="_blank" class="agendamento-btn">
+                AGENDAMENTOS (11) 98228-8228
+            </a>
+        </div>
+    </header>
+
+    <!-- Seção de Dentistas -->
+    <main class="treatments-page">
+        <h2>Conheça Nossos Profissionais</h2>
+        <p class="section-desc">Nossa equipe é formada por especialistas altamente qualificados e dedicados a proporcionar o melhor atendimento e conforto para você e sua família.</p>
+        
+        <div class="treatments-grid">
+            <div class="treatment-card">
+                <img src="../img/carlos.png" alt="Dr. Carlos">
+                <h3>Dr. Carlos Eduardo Mendes</h3>
+                <p><strong>Diretor Técnico / Implantodontia</strong><br>CROSP – CD 99.888</p>
+                <p>Especialista em reabilitação oral e implantes dentários, com mais de 15 anos de experiência transformando sorrisos.</p>
+            </div>
+            <div class="treatment-card">
+                <img src="../img/ana.png" alt="Dra. Ana">
+                <h3>Dra. Ana Paula Souza</h3>
+                <p><strong>Ortodontia e Ortopedia Facial</strong><br>CROSP – CD 45.123</p>
+                <p>Focada em tratamentos ortodônticos modernos (aparelhos estéticos e alinhadores invisíveis) para todas as idades.</p>
+            </div>
+            <div class="treatment-card">
+                <img src="../img/marcos.png" alt="Dr. Marcos">
+                <h3>Dr. Marcos Vinicius Lima</h3>
+                <p><strong>Endodontia (Tratamento de Canal)</strong><br>CROSP – CD 78.412</p>
+                <p>Especialista em procedimentos indolores com tecnologia microscópica avançada para preservar a estrutura dental.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Sorriso Santana - Unidade Central</h3>
+                <p>Avenida dos Girassóis, 1500 - Sala 42</p>
+                <p>Vila Esperança – São Paulo – SP</p>
+                <p>CEP 05123-900</p>
+            </div>
+            <div class="footer-col">
+                <h3>Horário de Funcionamento</h3>
+                <p>Segunda a Sexta: das 08h às 18h</p>
+                <p>Sábados: das 08h às 12h</p>
+                <p>Central de Atendimento: (11) 3333-4444</p>
+            </div>
+            <div class="footer-col">
+                <h3>Direção Técnica</h3>
+                <p>Dr. Carlos Eduardo Mendes</p>
+                <p>CROSP – CD 99.888</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Clínica Odontológica Sorriso Santana LTDA. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Widget do Chatbot -->
+    <div class="chatbot-container">
+        <button id="chatbotToggle" class="chatbot-toggle">❔ Precisa de ajuda?</button>
+        <div id="chatbotBox" class="chatbot-box hidden">
+            <div class="chatbot-header">
+                <span>Assistente Virtual - Sorriso Santana</span>
+                <button id="chatbotClose">&times;</button>
+            </div>
+            <div id="chatbotBody" class="chatbot-body">
+                <div class="bot-msg">Olá! Gostaria de agendar uma avaliação com algum dos nossos dentistas?</div>
+            </div>
+            <div class="chatbot-footer">
+                <input type="text" id="chatbotInput" placeholder="Digite sua dúvida...">
+                <button id="chatbotSend">Enviar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../script/script.js"></script>
+</body>
+</html>

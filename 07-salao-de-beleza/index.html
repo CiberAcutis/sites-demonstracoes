@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>✨ Studio Bella - Salão de Beleza & Estética</title>
+  <link rel="stylesheet" href="./css/estilo.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <header class="site-header-top">
+    <div class="nav-container-top">
+      <div class="logo-top">
+        <h1><a href="index.html">✨ Studio Bella</a></h1>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav class="nav-menu-top" id="navMenu">
+        <ul>
+          <li><a href="index.html" class="active">HOME</a></li>
+          <li><a href="html/servicos.html">SERVIÇOS</a></li>
+          <li><a href="html/equipe.html">EQUIPE</a></li>
+          <li><a href="html/contato.html">CONTATO</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="hero-salao">
+      <div class="hero-texto">
+        <span class="badge-destaque">BELEZA & BEM-ESTAR</span>
+        <h2>VALORIZE A SUA BELEZA NATURAL</h2>
+        <p>Um espaço exclusivo pensado para cuidar dos seus cabelos, unhas e pele com técnicas modernas e atendimento personalizado.</p>
+        <div class="hero-botoes">
+          <a href="contato.html" class="btn-primario">Agendar Horário</a>
+          <a href="servicos.html" class="btn-secundario">Ver Serviços</a>
+        </div>
+      </div>
+      <div class="hero-imagem">
+        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80" alt="Interior do Studio Bella">
+      </div>
+    </section>
+
+    <section class="secao-pilares">
+      <h2 class="titulo-principal">NOSSAS ESPECIALIDADES</h2>
+      <div class="grid-pilares">
+        <div class="pilar-card">
+          <div class="pilar-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3>Cabelos & Coloração</h3>
+          <p>Cortes modernos, mechas, luzes e tratamentos reconstrutivos profundos.</p>
+        </div>
+        <div class="pilar-card">
+          <div class="pilar-icon"><i class="fa-solid fa-hand-sparkles"></i></div>
+          <h3>Manicure & Pedicure</h3>
+          <p>Esmaltação em gel, unhas decoradas e cuidados completos para mãos e pés.</p>
+        </div>
+        <div class="pilar-card">
+          <div class="pilar-icon"><i class="fa-solid fa-face-smile"></i></div>
+          <h3>Estética Facial</h3>
+          <p>Limpeza de pele, design de sobrancelhas e micropigmentação.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao-destaque-especial">
+      <div class="destaque-split">
+        <div class="destaque-img">
+          <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=700&q=80" alt="Mechas e Blondes">
+        </div>
+        <div class="destaque-info">
+          <span class="badge-destaque">ESPECIALIDADE DA CASA</span>
+          <h3>Mechas & Blondes Iluminados</h3>
+          <p>Técnicas avançadas de descoloração com proteção térmica e reconstrução imediata, mantendo a saúde, maciez e o brilho intenso dos fios.</p>
+          <a href="servicos.html" class="link-detalhes">Conhecer pacotes capilares <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="ano"></span> Studio Bella Salão de Beleza. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="./script/script.js"></script>
+</body>
+</html>
