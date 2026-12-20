@@ -29,3 +29,10 @@ O arquivo **`index.html`** na raiz funciona como página principal para acessar 
 1. Clone o repositório:
    ```bash
    git clone [https://github.com/CiberAcutis/sites-demonstra-es.git](https://github.com/CiberAcutis/sites-demonstra-es.git)
+
+📬 Contato
+Quer um site personalizado para o seu negócio ou projeto? Fale conosco:
+
+Instagram: @ciberacutis
+
+E-mail: ciberacutis@gmail.com
