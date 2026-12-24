@@ -1,73 +1,15 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contato - ✂ Barbearia Senhorita Navalhaeira</title>
-  <link rel="stylesheet" href="../css/estilo.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-</head>
-<body>
-
-  <header class="site-header-top">
-    <div class="nav-container-top">
-      <div class="logo-top">
-        <h1>✂ Barbearia Senhorita Navalhaeira</h1>
-      </div>
-      <nav class="nav-menu-top">
-        <ul>
-          <li><a href="../index.html">HOME</a></li>
-          <li><a href="nos.html">A BARBEARIA</a></li>
-          <li><a href="horarios.html">HORÁRIOS</a></li>
-          <li><a href="feedback.html">FEEDBACKS</a></li>
-          <li><a href="contato.html" class="active">CONTATO</a></li>
-        </ul>
-      </nav>
-      <div class="social-icons">
-        <a href="#"><i class="fa-brands fa-youtube"></i></a>
-        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-        <a href="#"><i class="fa-brands fa-instagram"></i></a>
-      </div>
-    </div>
-  </header>
-
-  <main class="main-internal">
-    <section class="card-conteudo-pagina">
-      <h2>Fale Conosco</h2>
-      <p>Preencha os dados abaixo para tirar dúvidas ou agendar o seu horário.</p>
-
-      <form class="form-contato">
-        <div class="campo">
-          <label for="nome">Seu Nome:</label>
-          <input type="text" id="nome" required placeholder="Nome completo">
-        </div>
-        <div class="campo">
-          <label for="modalidade">Serviço Desejado:</label>
-          <select id="modalidade" required>
-            <option value="">Selecione...</option>
-            <option value="corte">Corte de Cabelo</option>
-            <option value="barba">Barba Tradicional</option>
-            <option value="combo">Combo Cabelo + Barba</option>
-            <option value="vip">Plano de Assinatura VIP</option>
-          </select>
-        </div>
-        <div class="campo">
-          <label for="whatsapp">WhatsApp:</label>
-          <input type="tel" id="whatsapp" required placeholder="(11) 9XXXX-XXXX">
-        </div>
-        <button type="submit" class="btn">Enviar Mensagem</button>
-      </form>
-
-      <div class="acao-centro">
-        <a href="../index.html" class="btn-voltar">Voltar para a Página Inicial</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <p>© <span id="ano"></span> ✂ Barbearia Senhorita Navalhaeira. Todos os direitos reservados.</p>
-  </footer>
-
-  <script src="../script/script.js"></script>
-</body>
-</html>
+<html lang="pt-BR"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contato - Barbearia Senhorita Navalhaeira</title><meta name="description" content="Cortes masculinos e barboterapia.">
+<link rel="stylesheet" href="../css/estilo.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></head><body>
+<header class="site-header-top"><div class="nav-container-top">
+<div class="logo-top"><h1><a href="../index.html">✂ Barbearia Senhorita Navalhaeira</a></h1></div>
+<button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
+<nav class="nav-menu-top" id="navMenu"><ul><li><a href="../index.html">Início</a></li><li><a href="nos.html">Nossa história</a></li><li><a href="horarios.html">Horários</a></li><li><a href="../index.html#planos">Planos</a></li><li><a href="feedback.html">Depoimentos</a></li><li><a href="contato.html" class=active>Contato</a></li></ul></nav><div class="social-icons"><a href="https://www.instagram.com" aria-label="instagram" target="_blank"><i class="fa-brands fa-instagram"></i></a></div></div></header>
+<main class="main-internal"><section class="card-conteudo-pagina"><h2>Contato</h2><p>Preencha e envie a mensagem pelo WhatsApp.</p><form class="form-contato" id="form-contato" data-zap="5511900000000">
+<label for="nome">Seu nome</label><input id="nome" required><label for="servico">Serviço</label><select id="servico" required><option>Corte de cabelo</option><option>Barba tradicional</option><option>Cabelo e barba</option><option>Plano de assinatura</option></select>
+<button class="btn-contratar">Enviar pelo WhatsApp</button></form><div class="acao-centro"><a href="../index.html" class="btn-voltar">Voltar para o início</a></div></section></main>
+<footer class="site-footer"><p>© <span id="ano"></span> Barbearia Senhorita Navalhaeira. Todos os direitos reservados.</p></footer>
+<script src="../script/script.js"></script></body></html>

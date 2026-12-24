@@ -652,3 +652,11 @@ body {
     gap: 12px;
   }
 }
+.nav-menu-top.open{max-height:420px}
+.form-contato{display:grid;gap:10px;max-width:460px}
+.form-contato input,.form-contato select{padding:12px;background:#0c0c0e;color:#fff;border:1px solid #555;border-radius:4px}
+.form-contato button{border:0;cursor:pointer}
+.tabela-horarios{width:100%;border-collapse:collapse}
+.tabela-horarios th,.tabela-horarios td{text-align:left;padding:12px;border-bottom:1px solid #333}
+.grid-feedbacks{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.feedback-card{padding:20px;border:1px solid #333;border-radius:6px}
